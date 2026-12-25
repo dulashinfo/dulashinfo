@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Dulash Edirisinghe — Cybersecurity</title>
+  <desc id="desc">A neon cyber terminal profile banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#101a35"/></linearGradient>
+    <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#37e7c5"/><stop offset="1" stop-color="#8795ff"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#75a8ff" stroke-opacity=".09"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1010" cy="85" r="90" fill="#37e7c5" opacity=".12" filter="url(#soft)"/>
+  <circle cx="170" cy="310" r="80" fill="#8795ff" opacity=".12" filter="url(#soft)"/>
+  <rect x="62" y="58" width="1076" height="244" rx="18" fill="#08101e" fill-opacity=".74" stroke="#6382a8" stroke-opacity=".34"/>
+  <circle cx="96" cy="85" r="6" fill="#ff6b78"/><circle cx="118" cy="85" r="6" fill="#ffc857"/><circle cx="140" cy="85" r="6" fill="#37e7c5"/>
+  <text x="170" y="91" fill="#8ca3bf" font-family="monospace" font-size="14">dulash@security-lab: ~</text>
+  <text x="100" y="166" fill="#37e7c5" font-family="monospace" font-size="20">&gt; whoami</text>
+  <text x="100" y="222" fill="#f2f6ff" font-family="Arial, sans-serif" font-weight="700" font-size="45">DULASH EDIRISINGHE</text>
+  <text x="102" y="262" fill="url(#glow)" font-family="monospace" font-size="19">CYBERSECURITY  /  DIGITAL FORENSICS  /  SOC</text>
+  <text x="100" y="286" fill="#8ca3bf" font-family="monospace" font-size="14">&gt; learning, investigating, defending_</text>
+  <path d="M1064 147l32 32-32 32m42 0h42" fill="none" stroke="url(#glow)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+</svg>
